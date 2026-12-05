@@ -12,9 +12,9 @@ export const personProfile = {
   name: "田中 省伍",
   /** 表記ゆれと各媒体のハンドル。指名検索の受け皿を広げる */
   alternateName: ["田中省伍", "shogoworks", "shogo_works"],
-  jobTitle: "Software Engineer & AI Instructor",
+  jobTitle: "Software Engineer",
   description:
-    "現役エンジニア。業務委託・受託でのアプリ開発とAI業務自動化を手がけ、あわせてAI活用の指導・講師登壇を行っています。",
+    "現役エンジニア。業務委託・受託でのアプリ開発とAI業務自動化を手がけ、あわせてAIを業務に組み込む支援と講師登壇を行っています。",
   image: "/assets/images/profile.jpg",
   knowsAbout: [
     "AI業務自動化",

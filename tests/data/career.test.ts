@@ -37,7 +37,7 @@ describe("career データ", () => {
   });
 
   /**
-   * ブランドの肩書きは SE・AIエンジニア・AI活用講師で、「コンサル」「フリーランス」は自称に使わない。
+   * ブランドの肩書きはシステムエンジニアで、「コンサル」「フリーランス」は自称に使わない。
    * 自己紹介ページの経歴に旧肩書きが戻らないことを見る。
    */
   it("role・summary・highlights に「コンサル」「フリーランス」を含まないこと", () => {
@@ -50,6 +50,22 @@ describe("career データ", () => {
       for (const highlight of experience.highlights) {
         expect(highlight).not.toMatch(retiredTitle);
       }
+    }
+  });
+
+  /**
+   * 「AI講師」「AIエンジニア」は何をする人か伝わらないため肩書きに使わない。
+   * 講師の仕事は「業務へのAI導入支援」のように中身で書く。
+   */
+  it("経歴の role と講師実績の title に「AI講師」「AI活用講師」「AIエンジニア」を含まないこと", () => {
+    const retiredAiTitle = /(AI講師|AI活用講師|AIエンジニア)/;
+
+    for (const experience of careerExperiences) {
+      expect(experience.role).not.toMatch(retiredAiTitle);
+    }
+
+    for (const teaching of teachingExperience) {
+      expect(teaching.title).not.toMatch(retiredAiTitle);
     }
   });
 

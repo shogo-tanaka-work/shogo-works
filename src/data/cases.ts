@@ -62,7 +62,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "ai-training-100",
-    title: "AI活用研修・プログラミング指導（延べ100名以上）",
+    title: "業務へのAI導入支援・プログラミング指導（延べ100名以上）",
     category: "研修・指導",
     clientType: "AIスクール受講生 / 個人",
     period: "2025年〜継続中",
