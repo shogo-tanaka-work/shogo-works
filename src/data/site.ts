@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "shogoworks",
   title: "shogoworks | Web開発 × AI エンジニア",
   description:
-    "shogoworks - 開発歴5年以上のエンジニアが、業務委託・受託でのアプリ開発を主軸に、AI活用の指導・講師登壇まで対応します。企業・個人向けのAI活用セミナーやマンツーマンサポートも実施中。",
+    "shogoworks - 開発歴5年以上のエンジニアが、業務委託・受託でのアプリ開発を主軸に、AIを業務に組み込む支援・講師登壇まで対応します。企業・個人向けのAI活用セミナーやマンツーマンサポートも実施中。",
   url: "https://shogoworks.com",
   ogImage: "/og-image.png",
   twitter: "@shogo_works",
