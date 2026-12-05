@@ -54,7 +54,7 @@ export const platformRoutes: PlatformRoute[] = [
     links: [platformLinks.lancersAppProduction],
   },
   {
-    serviceName: "Claude Codeでのアプリ開発・仕組みづくりの伴走",
+    serviceName: "Claude Codeでのアプリ開発・仕組みづくりの支援",
     links: [platformLinks.mentaClaudeCode],
   },
   {
