@@ -11,7 +11,7 @@ export const knowledgeServiceLinks: Record<string, readonly KnowledgeServiceLink
   "prompt-engineering/role-prompting": [
     {
       serviceId: "personal-support",
-      reason: "ロールの設定を含むプロンプト設計を、ご自身の業務に当てはめるところまでマンツーマンで伴走します。",
+      reason: "ロールの設定を含むプロンプト設計を、ご自身の業務に当てはめるところまでマンツーマンで支援します。",
     },
   ],
   "ai-tools/codex/speed": [
@@ -29,7 +29,7 @@ export const knowledgeServiceLinks: Record<string, readonly KnowledgeServiceLink
   "ai-tools/codex/chrome-extension": [
     {
       serviceId: "personal-support",
-      reason: "Codex をブラウザ作業の自動化に使うところまで、ご自身の業務を題材にマンツーマンで伴走します。",
+      reason: "Codex をブラウザ作業の自動化に使うところまで、ご自身の業務を題材にマンツーマンで支援します。",
     },
   ],
   "web-development/cloudflare-docs/61-analytics-logs": [
