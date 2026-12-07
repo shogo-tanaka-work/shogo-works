@@ -46,7 +46,7 @@ export const differences: DifferenceItem[] = [
     aspect: "内製化",
     counterpart: "システム開発会社",
     others: "納品して終わりで、社内にコードの理解が残らない",
-    mine: "運用できる形に整理し、社内で回せる状態づくりまで伴走",
+    mine: "運用できる形に整理し、社内で運用できる状態になるまで支援",
   },
   {
     aspect: "指導の形式",

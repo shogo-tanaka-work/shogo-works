@@ -83,6 +83,13 @@ describe("career データ", () => {
     }
   });
 
+  it("current を立てていない経歴の period が「現在」で終わらないこと（終了した契約に終了月を書く）", () => {
+    for (const experience of careerExperiences) {
+      if (experience.current) continue;
+      expect(experience.period).not.toMatch(/現在$/);
+    }
+  });
+
   it("現職として扱う経歴の period が「現在」で終わること", () => {
     for (const experience of careerExperiences) {
       if (!experience.current) continue;
