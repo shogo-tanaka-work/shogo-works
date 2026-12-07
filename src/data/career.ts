@@ -31,13 +31,13 @@ export const careerExperiences: CareerExperience[] = [
     current: true,
   },
   {
-    period: "2025年6月 - 現在",
+    period: "2025年6月 - 2026年11月",
     company: "byTech（業務委託）",
     role: "講師・社内SE",
     employment: "業務委託",
     teamSize: "1名（主担当）",
     summary:
-      "法人・個人向けにAIを業務に組み込む支援をしながら、社内SEとして業務自動化ツール・AIエージェントの開発を担当。2026年9月からは副業として続けています。",
+      "法人・個人向けにAIを業務に組み込む支援をしながら、社内SEとして業務自動化ツール・AIエージェントの開発を担当しました。",
     highlights: [
       "法人・個人向けにAIツール活用のレクチャーを実施（業務ヒアリング、As-Is/To-Be分析、改善提案を含む）",
       "マーケティング効率化ツールを開発（GA4・Google広告・Microsoft Clarity のデータを取得するMCPサーバ構築）",
@@ -63,7 +63,6 @@ export const careerExperiences: CareerExperience[] = [
       "Claude Code",
       "Remotion",
     ],
-    current: true,
   },
   {
     period: "2025年3月 - 2025年5月",

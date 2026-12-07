@@ -9,10 +9,10 @@ export const stats: StatItem[] = [
   {
     value: "100名+",
     label: "業務へのAI導入支援",
-    description: "研修・講座・マンツーマン伴走",
+    description: "研修・講座・マンツーマンでの支援",
   },
   {
-    value: "PoC伴走",
+    value: "PoC支援",
     label: "AIベンチャーでの実務",
     description: "ユースケース選定から本格導入の判断まで",
   },
