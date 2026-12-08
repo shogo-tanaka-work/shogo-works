@@ -4,7 +4,7 @@ export const teachingExperience: TeachingExperience[] = [
   {
     title: "講師（業務へのAI導入支援）",
     organization: "byTech",
-    period: "2025年6月 - 現在",
+    period: "2025年6月 - 2026年11月",
     students: "30+",
     description: "AIを業務に組み込むまでを支援",
     type: "toC",
