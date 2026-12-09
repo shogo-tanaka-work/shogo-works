@@ -1,0 +1,12 @@
+---
+title: "教材化メモ：Cloudflare CLI（cf）1.0 GA"
+noteFor: "cloudflare/cloudflare-cli-cf-1-0-ga"
+date: 2026-12-08
+tags: ["cloudflare", "cli", "workers"]
+---
+
+- Cloudflare 教材の手順は `wrangler` 前提のものが多い。`cf` が推奨既定になったため、手順の併記または差し替えを検討する。
+- 演習案: 小さな Worker を `cf init` で作り、`cloudflare.config.ts` の `mode` で staging / production を切り替える。
+- `cf build` と `cf deploy --prebuilt` の「ビルド1回・デプロイ再利用」は、CI 教材の題材になる。
+- エージェント運用の観点（JSON 出力、`--dry-run`、コマンド検索）は、AI エージェントに権限を渡す教材と接続できる。
+- 移行コマンドの挙動は公式ドキュメントで確認してから教材化する。
