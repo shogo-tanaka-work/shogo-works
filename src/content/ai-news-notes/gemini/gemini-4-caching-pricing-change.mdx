@@ -1,0 +1,11 @@
+---
+title: "教材化メモ：Gemini 4 のキャッシュ課金変更"
+noteFor: "gemini/gemini-4-caching-pricing-change"
+date: 2026-12-11
+tags: ["gemini", "pricing", "caching", "gemini-api"]
+---
+
+- 既存の `implicit-caching` と `api-pricing-2026` に反映する。「書き込み無料・保持は best-effort」という前提が 2027-01-12 以降のGemini 4では変わる。
+- 教材化の軸は「キャッシュ書き込み課金の考え方」。読み出し割引と書き込み割増を、再利用する処理／しない処理で試算する演習にできる。
+- `cache_control={"mode": "off"}` の実装例と、Interactions API で毎ターン指定が要る点を手順化する。
+- Gemini 3 以前・Batch は対象外である点を表にして誤解を防ぐ。
