@@ -58,7 +58,7 @@ AIニュースの調査・記事化は `skills/` の手順に従う。記事本�
 
 ## 担当の定義（agents/）
 
-`agents/` には、ai-business-os の担当の定義（`../../../30_実行部隊/`）に足す、この repo での差分を置く（`researcher.local.md`・`writer.local.md`・`sales.local.md`）。呼び出し口は `.claude/agents/<英名>.md`。
+`agents/` には、ai-business-os の担当の定義（`../../../30_実行部隊/`）に足す、この repo での差分を置く（`researcher.local.md`・`writer.local.md`・`sales.local.md`・`operator.local.md`）。呼び出し口は `.claude/agents/<英名>.md`。
 
 ## 基本コマンド
 
