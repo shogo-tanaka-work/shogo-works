@@ -56,6 +56,10 @@ AIニュースの調査・記事化は `skills/` の手順に従う。記事本�
 - `skills/daily-ai-news-pipeline/` — 調査からPR作成までのオーケストレーション（日次・クラウド routine で毎日 9:00 JST）
 - `skills/weekly-ai-news-rollup/` — 週次確認ソースの巡回と、Claude Code / Codex のパッチをまとめる週次ロールアップ（毎週月曜 9:30 JST）
 
+## 担当の定義（agents/）
+
+`agents/` には、ai-business-os の担当の定義（`../../../30_実行部隊/`）に足す、この repo での差分を置く（`researcher.local.md`・`writer.local.md`・`sales.local.md`・`operator.local.md`）。呼び出し口は `.claude/agents/<英名>.md`。
+
 ## 基本コマンド
 
 ```bash
