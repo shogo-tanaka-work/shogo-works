@@ -1,0 +1,12 @@
+---
+title: "教材化メモ：AI Gateway のゲートウェイ単位トークン"
+noteFor: "cloudflare/ai-gateway-scoped-tokens"
+date: 2026-12-18
+tags: ["cloudflare", "ai-gateway", "access-control", "api-token"]
+---
+
+- **最小権限の原則**を AI の利用基盤に当てはめた具体例（Run / Read / Write の分離）として使える。
+- **爆発半径（blast radius）**の考え方を、「1トークンが全ゲートウェイに届く」旧仕様との対比で説明できる。
+- **権限が重ならない**設計は、実行権限と管理権限を分ける職務分掌の例になる。
+- **internal_id を使い再利用させない**設計は、同名リソース再作成時の権限引き継ぎ事故を避ける工夫として紹介できる。
+- 既存トークンは自動で絞られない点は、仕様変更後の棚卸しの重要性を示す題材になる。
