@@ -1,0 +1,12 @@
+---
+title: "教材化メモ：自己ホスト Agent Proxy"
+noteFor: "claude/claude-code-self-hosted-agent-proxy-beta"
+date: 2026-12-18
+tags: ["claude-code", "security", "self-hosted", "credentials"]
+---
+
+- **認証情報をエージェントに持たせない**設計（プロキシ注入方式）は、最小権限・秘密情報管理の教材に向く。
+- **バンドル（許可の単位）**は、エージェントの権限設計を「コネクタ＋許可ドメイン」で表す例として使える。
+- **ネットワーク規則とセットで初めて効く**点は、アプリ層の対策だけでは不十分という説明の材料になる。
+- **一部データが Anthropic に送られる**点は、データフロー図を描いて分類ポリシーと照合する演習に使える。
+- **制限事項**（SSH git、GraphQL、gRPC、WebSocket）は、導入前の互換性確認の練習になる。
