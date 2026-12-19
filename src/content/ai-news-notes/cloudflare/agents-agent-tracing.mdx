@@ -1,0 +1,12 @@
+---
+title: "教材化メモ：Cloudflare Agents の Agent tracing"
+noteFor: "cloudflare/agents-agent-tracing"
+date: 2026-12-17
+tags: ["cloudflare", "observability", "opentelemetry", "ai-governance"]
+---
+
+- **エージェントの可観測性**（セッション再生、トレースのウォーターフォール）の導入教材として使える。モデル呼び出し・ツール呼び出し・トークン消費を1本で見せられる。
+- **OpenTelemetry GenAI セマンティック規約**に沿う点は、ベンダー固有ではなく標準規約に寄せる設計判断の例になる。
+- **本文を既定で記録する**設定は、個人情報・機密の取り扱い演習に向く。`content: false` を標準にするか、環境別に切り替えるかを議論させる。
+- **既存ユーザーの移行**（パッケージ更新、`otlp` バインディング追加、`observability.agents` 削除）は、仕様変更への追従手順を教える題材になる。
+- **エージェント自身にトレースを問い合わせる**（`cf sql query`）使い方は、運用の自動化・自己診断の発想を伝える材料になる。
